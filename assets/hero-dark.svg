@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%" role="img" aria-label="Luqman Mohammed — Software Engineer in Zanzibar">
+  <title>Luqman Mohammed — Software Engineer</title>
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A12"/>
+      <stop offset="55%" stop-color="#0A1324"/>
+      <stop offset="100%" stop-color="#070D19"/>
+    </linearGradient>
+
+    <radialGradient id="aura-main" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="aura-left" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#2563EB" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#0284C7" stop-opacity="0.3"/>
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="medallion-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D182D"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#38BDF8" fill-opacity="0.14"/>
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="76%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect width="900" height="280" fill="url(#grid-fade)"/>
+    </mask>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="278" rx="16"/>
+    </clipPath>
+
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.72; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.75; }
+      75%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @keyframes shimmerMove {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes waveDrift1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-26px); }
+    }
+    @keyframes waveDrift2 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(22px); }
+    }
+    @keyframes nodeBlink {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+
+    .ring-outer {
+      transform-origin: 736px 124px;
+      animation: spinSlow 42s linear infinite;
+    }
+    .ring-inner {
+      transform-origin: 736px 124px;
+      animation: spinReverse 26s linear infinite;
+    }
+    .emblem-float {
+      animation: floatY 5.5s ease-in-out infinite;
+    }
+    .aura-pulse {
+      transform-origin: 736px 124px;
+      animation: breathe 7s ease-in-out infinite;
+    }
+    .status-ping {
+      transform-origin: 53px 51px;
+      animation: ping 2.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .shimmer-beam {
+      animation: shimmerMove 7.5s ease-in-out infinite;
+    }
+    .wave-1 {
+      animation: waveDrift1 9s ease-in-out infinite;
+    }
+    .wave-2 {
+      animation: waveDrift2 12s ease-in-out infinite;
+    }
+    .dot-a { animation: nodeBlink 3.2s ease-in-out infinite; }
+    .dot-b { animation: nodeBlink 4.1s ease-in-out 1.1s infinite; }
+    .dot-c { animation: nodeBlink 3.6s ease-in-out 2s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ring-outer, .ring-inner, .emblem-float, .aura-pulse,
+      .status-ping, .shimmer-beam, .wave-1, .wave-2,
+      .dot-a, .dot-b, .dot-c {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Base Card -->
+  <g clip-path="url(#card-clip)">
+    <rect width="900" height="280" rx="16" fill="url(#bg-dark)"/>
+    <rect width="900" height="280" fill="url(#aura-left)"/>
+    <rect width="900" height="280" fill="url(#dot-grid)" mask="url(#grid-mask)"/>
+
+    <!-- Ambient Aura behind Emblem -->
+    <circle class="aura-pulse" cx="736" cy="124" r="146" fill="url(#aura-main)"/>
+
+    <!-- Subtle Animated Ocean / Signal Waves -->
+    <g class="wave-1">
+      <path d="M -40 258 C 140 242, 300 272, 490 254 C 670 238, 790 268, 960 250"
+            fill="none" stroke="url(#wave-grad-1)" stroke-width="1.4"/>
+    </g>
+    <g class="wave-2">
+      <path d="M -40 268 C 170 254, 340 280, 540 264 C 710 248, 820 274, 960 262"
+            fill="none" stroke="url(#wave-grad-2)" stroke-width="1.1"/>
+    </g>
+
+    <!-- Top Edge Light Shimmer -->
+    <rect class="shimmer-beam" x="0" y="0.5" width="220" height="2" fill="url(#shimmer-line)"/>
+
+    <!-- Left Editorial Content -->
+    <!-- Eyebrow: Live Status + Coordinates -->
+    <g>
+      <circle class="status-ping" cx="53" cy="51" r="4" fill="#38BDF8"/>
+      <circle cx="53" cy="51" r="3.5" fill="#38BDF8"/>
+      <text x="67" y="55" class="mono" font-size="11.5" letter-spacing="1.4" fill="#7DD3FC">ZANZIBAR  ·  6.1659° S, 39.2026° E</text>
+    </g>
+
+    <!-- Name -->
+    <text x="48" y="114" class="sans" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Luqman Mohammed</text>
+
+    <!-- Role -->
+    <text x="48" y="149" class="sans" font-size="17.5" font-weight="500">
+      <tspan fill="#38BDF8" font-weight="600">Software Engineer</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#CBD5E1">Backend Systems &amp; Full-Stack Web</tspan>
+    </text>
+
+    <!-- Focus Line -->
+    <text x="48" y="182" class="sans" font-size="13.5" fill="#94A3B8">Shipping production software for education, agriculture, and local infrastructure.</text>
+
+    <!-- Minimal Stack Pills -->
+    <g transform="translate(48, 206)">
+      <rect x="0" y="0" width="54" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="27" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#E0F2FE">Java</text>
+
+      <rect x="64" y="0" width="102" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="115" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#E0F2FE">Spring Boot</text>
+
+      <rect x="176" y="0" width="96" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="224" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#E0F2FE">TypeScript</text>
+
+      <rect x="282" y="0" width="76" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="320" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#E0F2FE">Angular</text>
+
+      <rect x="368" y="0" width="96" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="416" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#E0F2FE">PostgreSQL</text>
+    </g>
+
+    <!-- Right Kinetic AUGX Brand Emblem -->
+    <g>
+      <!-- Outer Rotating Dashed Compass Ring -->
+      <g class="ring-outer">
+        <circle cx="736" cy="124" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 8"/>
+        <circle cx="736" cy="40" r="2.5" fill="#38BDF8" opacity="0.9"/>
+        <circle cx="820" cy="124" r="2" fill="#60A5FA" opacity="0.65"/>
+      </g>
+
+      <!-- Inner Counter-Rotating Orbital Arcs -->
+      <g class="ring-inner">
+        <circle cx="736" cy="124" r="67" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+        <path d="M 736 57 A 67 67 0 0 1 799 101" fill="none" stroke="url(#accent-grad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 736 191 A 67 67 0 0 1 673 147" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Subtle Accent Nodes -->
+      <circle class="dot-a" cx="634" cy="72" r="2" fill="#38BDF8"/>
+      <circle class="dot-b" cx="842" cy="84" r="1.8" fill="#60A5FA"/>
+      <circle class="dot-c" cx="644" cy="186" r="1.8" fill="#7DD3FC"/>
+
+      <!-- Floating Medallion Core -->
+      <g class="emblem-float">
+        <circle cx="736" cy="124" r="52" fill="url(#medallion-bg)" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.2"/>
+        <circle cx="736" cy="124" r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.1" stroke-width="1"/>
+
+        <!-- Custom Geometric AUGX Triangle + Ocean Wave Mark -->
+        <g transform="translate(736, 121)" filter="url(#soft-glow)">
+          <!-- Geometric A-Triangle Frame -->
+          <path d="M 0 -29 L 23 13 L 11.5 13 L 0 -9 L -11.5 13 L -23 13 Z"
+                fill="url(#accent-grad)"/>
+          <!-- Inner Triangle Cutout Accent -->
+          <path d="M -8.5 17 L 18 17 L 14.5 23 L -12.5 23 Z"
+                fill="#1D4ED8" opacity="0.9"/>
+          <!-- Sweeping Dual-Tone Ocean Wave across the Triangle -->
+          <path d="M -36 11 C -17 25, -2 2, 15 -2 C 25 -4, 32 0, 38 4 C 29 2, 21 4, 9.5 10.5 C -6 19, -21 27, -36 11 Z"
+                fill="#38BDF8"/>
+          <path d="M -30 18 C -13 28, 2 13.5, 17 8.5 C 25 6.5, 30.5 8.5, 34 10.5 C 26.5 10.5, 19 12.5, 9.5 17.5 C -4 24, -17 28, -30 18 Z"
+                fill="#0284C7" opacity="0.9"/>
+        </g>
+      </g>
+
+      <!-- AUGX Monogram Label -->
+      <text x="738.5" y="230" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="5" fill="#7DD3FC" opacity="0.9">AUGX</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="16" fill="none" stroke="url(#border-grad)" stroke-width="1.2"/>
+</svg>
